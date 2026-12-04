@@ -6,6 +6,7 @@ export interface MomoItem {
   category: Exclude<VarietyCategory, 'all'>;
   tag: string;
   description: string;
+  features: string[];
   image: string;
   badgeColor: string;
 }
@@ -45,6 +46,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Classic Favourite',
     description:
       'Soft, juicy, and delicately steamed in small batches for an authentic, comforting momo experience.',
+    features: ['Freshly Steamed', 'Soft & Juicy Texture', 'Authentic Flavours', 'Served with Special Chutney'],
     image: '/images/slider-2.jpeg',
     badgeColor: 'bg-[#F5ECE2] text-[#3A1808]',
   },
@@ -55,6 +57,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Extra Crunchy',
     description:
       'Golden, extra-crispy outer crunch wrapped around a juicy, spiced filling — made for serious crunch lovers.',
+    features: ['Extra Crunchy', 'Golden Fried', 'Special Coating', 'Customer Favourite'],
     image: '/images/kur.jfif',
     badgeColor: 'bg-[#F2A224]/20 text-[#7A4400]',
   },
@@ -65,6 +68,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Smoky & Spicy',
     description:
       'Charred, smoky, and coated in bold tandoori spices for an irresistible street-style finish.',
+    features: ['Smoky Flavour', 'Special Marinade', 'Rich Spices', 'Perfectly Grilled'],
     image: '/images/tan.jfif',
     badgeColor: 'bg-[#C83E2B]/15 text-[#9B2616]',
   },
@@ -75,6 +79,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Rich & Saucy',
     description:
       'Tender momos served swimming in a rich, aromatic house jhol broth that warms every bite.',
+    features: ['Authentic Nepali Style', 'Spicy Jhol Gravy', 'Rich Taste', 'Unique Experience'],
     image: '/images/jhol-momo.jpg',
     badgeColor: 'bg-[#C83E2B]/15 text-[#9B2616]',
   },
@@ -85,6 +90,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Golden Crisp',
     description:
       'Crisp golden exterior with a hot, savoury centre — paired with our signature spicy chutneys.',
+    features: ['Crispy Outer Layer', 'Rich Flavour', 'Perfect Crunch', 'Served Hot & Fresh'],
     image: '/images/fry.jpg',
     badgeColor: 'bg-[#F2A224]/20 text-[#7A4400]',
   },
@@ -95,6 +101,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Millet Craft',
     description:
       'Crafted with wholesome ragi flour for an earthy, nutritious twist without compromising on taste.',
+    features: ['Nutritious Ragi Flour', 'Healthy Option', 'Rich in Fibre', 'Unique Taste'],
     image: '/images/raggi.jfif',
     badgeColor: 'bg-[#3D5A3C]/15 text-[#2B422A]',
   },
@@ -105,6 +112,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Spinach Infused',
     description:
       'Vibrant green wrappers infused with fresh spinach, bringing a fresh, wholesome touch to every plate.',
+    features: ['Spinach Rich', 'Healthy Choice', 'Fresh Ingredients', 'Unique Green Dough'],
     image: '/images/palak.jfif',
     badgeColor: 'bg-[#3D5A3C]/15 text-[#2B422A]',
   },
@@ -115,6 +123,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Juicy Filling',
     description:
       'Seasoned minced chicken folded into hand-pleated wrappers and served steaming hot.',
+    features: ['Fresh Chicken Filling', 'Rich Taste', 'Juicy & Tender', 'Customer Favourite'],
     image: '/images/chicken.jfif',
     badgeColor: 'bg-[#F5ECE2] text-[#3A1808]',
   },
@@ -125,6 +134,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Rich & Creamy',
     description:
       'Soft, spiced cottage cheese filling crafted for paneer lovers across classic and crunchy styles.',
+    features: ['Fresh Paneer Filling', 'Rich Taste', 'Soft Texture', 'Perfectly Seasoned'],
     image: '/images/pan.jfif',
     badgeColor: 'bg-[#F2A224]/20 text-[#7A4400]',
   },
@@ -135,6 +145,7 @@ export const MOMO_VARIETIES: MomoItem[] = [
     tag: 'Sweet & Savoury',
     description:
       'Tender sweet corn kernels blended with mild herbs and aromatics for a delightfully balanced bite.',
+    features: ['Sweet Corn Filling', 'Unique Flavour', 'Soft & Juicy', 'Kids Favourite'],
     image: '/images/corn.png',
     badgeColor: 'bg-[#F2A224]/20 text-[#7A4400]',
   },
